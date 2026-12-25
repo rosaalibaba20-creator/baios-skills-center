@@ -1,0 +1,110 @@
+{
+  "version": "0.1.0",
+  "skills": [
+    {
+      "id": "SK-001",
+      "name": "mission-management",
+      "title": "مدیریت مأموریت",
+      "path": "skills/mission-management/SKILL.md",
+      "status": "draft"
+    },
+    {
+      "id": "SK-002",
+      "name": "agent-coordination",
+      "title": "هماهنگی عامل‌ها",
+      "path": "skills/agent-coordination/SKILL.md",
+      "status": "draft"
+    },
+    {
+      "id": "SK-003",
+      "name": "architecture-audit",
+      "title": "ممیزی معماری",
+      "path": "skills/architecture-audit/SKILL.md",
+      "status": "draft"
+    },
+    {
+      "id": "SK-004",
+      "name": "acceptance-review",
+      "title": "پذیرش L4",
+      "path": "skills/acceptance-review/SKILL.md",
+      "status": "draft"
+    },
+    {
+      "id": "SK-005",
+      "name": "security-privacy",
+      "title": "امنیت و حریم خصوصی",
+      "path": "skills/security-privacy/SKILL.md",
+      "status": "draft"
+    },
+    {
+      "id": "SK-006",
+      "name": "quality-testing",
+      "title": "آزمون کیفیت",
+      "path": "skills/quality-testing/SKILL.md",
+      "status": "draft"
+    },
+    {
+      "id": "SK-007",
+      "name": "ux-design",
+      "title": "طراحی تجربه کاربری",
+      "path": "skills/ux-design/SKILL.md",
+      "status": "draft"
+    },
+    {
+      "id": "SK-008",
+      "name": "visual-design",
+      "title": "طراحی بصری",
+      "path": "skills/visual-design/SKILL.md",
+      "status": "draft"
+    },
+    {
+      "id": "SK-009",
+      "name": "software-development",
+      "title": "توسعه نرم‌افزار",
+      "path": "skills/software-development/SKILL.md",
+      "status": "draft"
+    },
+    {
+      "id": "SK-010",
+      "name": "innovation-review",
+      "title": "ارزیابی نوآوری",
+      "path": "skills/innovation-review/SKILL.md",
+      "status": "draft"
+    },
+    {
+      "id": "SK-011",
+      "name": "customer-club",
+      "title": "باشگاه مشتریان",
+      "path": "skills/customer-club/SKILL.md",
+      "status": "draft"
+    },
+    {
+      "id": "SK-012",
+      "name": "smart-life",
+      "title": "دستیار زندگی",
+      "path": "skills/smart-life/SKILL.md",
+      "status": "draft"
+    },
+    {
+      "id": "SK-013",
+      "name": "knowledge-management",
+      "title": "مدیریت دانش",
+      "path": "skills/knowledge-management/SKILL.md",
+      "status": "draft"
+    },
+    {
+      "id": "SK-014",
+      "name": "cost-monitoring",
+      "title": "پایش هزینه",
+      "path": "skills/cost-monitoring/SKILL.md",
+      "status": "draft"
+    },
+    {
+      "id": "SK-015",
+      "name": "management-report",
+      "title": "گزارش مدیریتی",
+      "path": "skills/management-report/SKILL.md",
+      "status": "draft"
+    }
+  ]
+}
