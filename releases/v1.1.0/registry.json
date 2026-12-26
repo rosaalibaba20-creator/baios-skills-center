@@ -1,0 +1,163 @@
+{
+  "version": "1.1.0",
+  "status": "source-ready-host-runtime-unverified",
+  "skills": [
+    {
+      "name": "baios-architecture-guardian",
+      "path": "skills/baios-architecture-guardian/SKILL.md",
+      "roles": [
+        "DE-003",
+        "DE-005"
+      ],
+      "scenario_count": 5,
+      "host_runtime_verified": false
+    },
+    {
+      "name": "baios-ceo-dashboard",
+      "path": "skills/baios-ceo-dashboard/SKILL.md",
+      "roles": [
+        "DE-000",
+        "DE-001",
+        "DE-007"
+      ],
+      "scenario_count": 5,
+      "host_runtime_verified": false
+    },
+    {
+      "name": "baios-code-factory",
+      "path": "skills/baios-code-factory/SKILL.md",
+      "roles": [
+        "DE-004",
+        "DE-003"
+      ],
+      "scenario_count": 5,
+      "host_runtime_verified": false
+    },
+    {
+      "name": "baios-cost-controller",
+      "path": "skills/baios-cost-controller/SKILL.md",
+      "roles": [
+        "DE-009",
+        "DE-000"
+      ],
+      "scenario_count": 5,
+      "host_runtime_verified": false
+    },
+    {
+      "name": "baios-creative-studio",
+      "path": "skills/baios-creative-studio/SKILL.md",
+      "roles": [
+        "DE-008",
+        "DE-013"
+      ],
+      "scenario_count": 5,
+      "host_runtime_verified": false
+    },
+    {
+      "name": "baios-customer-club-expert",
+      "path": "skills/baios-customer-club-expert/SKILL.md",
+      "roles": [
+        "DE-001",
+        "DE-006",
+        "DE-005"
+      ],
+      "scenario_count": 5,
+      "host_runtime_verified": false
+    },
+    {
+      "name": "baios-decision-executor",
+      "path": "skills/baios-decision-executor/SKILL.md",
+      "roles": [
+        "DE-000",
+        "DE-007"
+      ],
+      "scenario_count": 5,
+      "host_runtime_verified": false
+    },
+    {
+      "name": "baios-digital-employee-manager",
+      "path": "skills/baios-digital-employee-manager/SKILL.md",
+      "roles": [
+        "DE-011",
+        "DE-000"
+      ],
+      "scenario_count": 5,
+      "host_runtime_verified": false
+    },
+    {
+      "name": "baios-github-guardian",
+      "path": "skills/baios-github-guardian/SKILL.md",
+      "roles": [
+        "DE-003",
+        "DE-004",
+        "DE-005"
+      ],
+      "scenario_count": 5,
+      "host_runtime_verified": false
+    },
+    {
+      "name": "baios-idea-evaluator",
+      "path": "skills/baios-idea-evaluator/SKILL.md",
+      "roles": [
+        "DE-010",
+        "DE-001",
+        "DE-006"
+      ],
+      "scenario_count": 5,
+      "host_runtime_verified": false
+    },
+    {
+      "name": "baios-innovation-hunter",
+      "path": "skills/baios-innovation-hunter/SKILL.md",
+      "roles": [
+        "DE-002",
+        "DE-010"
+      ],
+      "scenario_count": 5,
+      "host_runtime_verified": false
+    },
+    {
+      "name": "baios-master-coordinator",
+      "path": "skills/baios-master-coordinator/SKILL.md",
+      "roles": [
+        "DE-000",
+        "DE-003",
+        "DE-007"
+      ],
+      "scenario_count": 5,
+      "host_runtime_verified": false
+    },
+    {
+      "name": "baios-memory-manager",
+      "path": "skills/baios-memory-manager/SKILL.md",
+      "roles": [
+        "DE-007",
+        "DE-011"
+      ],
+      "scenario_count": 5,
+      "host_runtime_verified": false
+    },
+    {
+      "name": "baios-quality-inspector",
+      "path": "skills/baios-quality-inspector/SKILL.md",
+      "roles": [
+        "DE-005",
+        "DE-003"
+      ],
+      "scenario_count": 5,
+      "host_runtime_verified": false
+    },
+    {
+      "name": "baios-ui-ux-architect",
+      "path": "skills/baios-ui-ux-architect/SKILL.md",
+      "roles": [
+        "DE-012",
+        "DE-013",
+        "DE-014",
+        "DE-001"
+      ],
+      "scenario_count": 5,
+      "host_runtime_verified": false
+    }
+  ]
+}

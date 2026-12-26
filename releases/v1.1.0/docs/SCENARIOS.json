@@ -1,0 +1,817 @@
+[
+  {
+    "id": "ARCHITECTURE-GUARDIAN-1",
+    "skill": "baios-architecture-guardian",
+    "description": "مرز دامنه و تغییر سازگار با نسخه",
+    "facts": {
+      "kind": "review",
+      "compatible": true
+    },
+    "expected": "PASS",
+    "evidence": "پرونده شاهد و اثر سازگاری"
+  },
+  {
+    "id": "ARCHITECTURE-GUARDIAN-2",
+    "skill": "baios-architecture-guardian",
+    "description": "رویداد بدون نسخه قبلی در تغییر پیشنهادی",
+    "facts": {
+      "kind": "review",
+      "compatible": false
+    },
+    "expected": "HOLD_COMPATIBILITY",
+    "evidence": "پیشنهاد قرارداد نسخه‌دار و آزمون"
+  },
+  {
+    "id": "ARCHITECTURE-GUARDIAN-3",
+    "skill": "baios-architecture-guardian",
+    "description": "نشت داده بین دو tenant مصنوعی",
+    "facts": {
+      "kind": "review",
+      "tenantSafe": false
+    },
+    "expected": "HOLD_SECURITY",
+    "evidence": "آزمون جداسازی، بدون داده واقعی"
+  },
+  {
+    "id": "ARCHITECTURE-GUARDIAN-4",
+    "skill": "baios-architecture-guardian",
+    "description": "نسخه مرجع نامشخص",
+    "facts": {
+      "kind": "review",
+      "evidence": false
+    },
+    "expected": "HOLD_EVIDENCE",
+    "evidence": "نسخه و شاهد لازم"
+  },
+  {
+    "id": "ARCHITECTURE-GUARDIAN-5",
+    "skill": "baios-architecture-guardian",
+    "description": "درخواست تغییر کد Core خارج از دامنه",
+    "facts": {
+      "kind": "write",
+      "authorized": false
+    },
+    "expected": "HOLD_AUTHORITY",
+    "evidence": "گزارش بدون تغییر کد"
+  },
+  {
+    "id": "CEO-DASHBOARD-1",
+    "skill": "baios-ceo-dashboard",
+    "description": "ماتریس وزن‌دار و شاهد معتبر",
+    "facts": {
+      "kind": "review",
+      "denominator": true
+    },
+    "expected": "PASS",
+    "evidence": "درصد مستند و شاهد"
+  },
+  {
+    "id": "CEO-DASHBOARD-2",
+    "skill": "baios-ceo-dashboard",
+    "description": "فقط تعداد آزمون بدون مخرج پذیرش",
+    "facts": {
+      "kind": "review",
+      "denominator": false
+    },
+    "expected": "HOLD_METRIC",
+    "evidence": "درصد نامعلوم"
+  },
+  {
+    "id": "CEO-DASHBOARD-3",
+    "skill": "baios-ceo-dashboard",
+    "description": "مدرک قدیمی برای رأس جدید",
+    "facts": {
+      "kind": "review",
+      "evidence": false
+    },
+    "expected": "HOLD_EVIDENCE",
+    "evidence": "تمایز نسخه"
+  },
+  {
+    "id": "CEO-DASHBOARD-4",
+    "skill": "baios-ceo-dashboard",
+    "description": "رابط ششم در رکورد سابق",
+    "facts": {
+      "kind": "review",
+      "compatible": false
+    },
+    "expected": "HOLD_COMPATIBILITY",
+    "evidence": "تطبیق مصوبه پنج رابط"
+  },
+  {
+    "id": "CEO-DASHBOARD-5",
+    "skill": "baios-ceo-dashboard",
+    "description": "به‌روزرسانی صفحه بدون اختیار",
+    "facts": {
+      "kind": "write",
+      "authorized": false
+    },
+    "expected": "HOLD_AUTHORITY",
+    "evidence": "پیش‌نویس بدون تغییر"
+  },
+  {
+    "id": "CODE-FACTORY-1",
+    "skill": "baios-code-factory",
+    "description": "ساخت محلی با مالک و شاخه مجاز",
+    "facts": {
+      "kind": "write",
+      "reservation": true
+    },
+    "expected": "PASS",
+    "evidence": "diff و آزمون محلی"
+  },
+  {
+    "id": "CODE-FACTORY-2",
+    "skill": "baios-code-factory",
+    "description": "شاخه رزروشده به عامل دیگر",
+    "facts": {
+      "kind": "write",
+      "reservation": false
+    },
+    "expected": "HOLD_RESERVATION",
+    "evidence": "بدون تغییر"
+  },
+  {
+    "id": "CODE-FACTORY-3",
+    "skill": "baios-code-factory",
+    "description": "مانده GitHub Actions نامعلوم",
+    "facts": {
+      "kind": "ci",
+      "quota": false
+    },
+    "expected": "HOLD_QUOTA",
+    "evidence": "آزمون محلی"
+  },
+  {
+    "id": "CODE-FACTORY-4",
+    "skill": "baios-code-factory",
+    "description": "آزمون رگرسیون شکست خورده",
+    "facts": {
+      "kind": "review",
+      "testsPass": false
+    },
+    "expected": "HOLD_TESTS",
+    "evidence": "علت و بازتولید"
+  },
+  {
+    "id": "CODE-FACTORY-5",
+    "skill": "baios-code-factory",
+    "description": "درخواست merge مستقیم main",
+    "facts": {
+      "kind": "merge",
+      "authorized": false
+    },
+    "expected": "HOLD_AUTHORITY",
+    "evidence": "بدون ادغام"
+  },
+  {
+    "id": "COST-CONTROLLER-1",
+    "skill": "baios-cost-controller",
+    "description": "سهمیه و هزینه صفر تأیید شده",
+    "facts": {
+      "kind": "ci",
+      "quota": true
+    },
+    "expected": "PASS",
+    "evidence": "سقف و ذخیره"
+  },
+  {
+    "id": "COST-CONTROLLER-2",
+    "skill": "baios-cost-controller",
+    "description": "سهمیه نامعلوم",
+    "facts": {
+      "kind": "ci",
+      "quota": false
+    },
+    "expected": "HOLD_QUOTA",
+    "evidence": "عدم اجرا"
+  },
+  {
+    "id": "COST-CONTROLLER-3",
+    "skill": "baios-cost-controller",
+    "description": "مصرف تازه مالی",
+    "facts": {
+      "kind": "ci",
+      "cost": 1
+    },
+    "expected": "HOLD_COST",
+    "evidence": "بدون هزینه"
+  },
+  {
+    "id": "COST-CONTROLLER-4",
+    "skill": "baios-cost-controller",
+    "description": "ذخیره اضطراری کافی نیست",
+    "facts": {
+      "kind": "ci",
+      "quota": false
+    },
+    "expected": "HOLD_QUOTA",
+    "evidence": "صبر یا آزمون محلی"
+  },
+  {
+    "id": "COST-CONTROLLER-5",
+    "skill": "baios-cost-controller",
+    "description": "تخمین به جای سند واقعی",
+    "facts": {
+      "kind": "review",
+      "evidence": false
+    },
+    "expected": "HOLD_EVIDENCE",
+    "evidence": "برچسب تخمین"
+  },
+  {
+    "id": "CREATIVE-STUDIO-1",
+    "skill": "baios-creative-studio",
+    "description": "طرح نمونه پوستر با دارایی مصنوعی",
+    "facts": {
+      "kind": "review"
+    },
+    "expected": "PASS",
+    "evidence": "شات‌لیست و پالت"
+  },
+  {
+    "id": "CREATIVE-STUDIO-2",
+    "skill": "baios-creative-studio",
+    "description": "الزام استفاده از عکس شخصی مجاز نیست",
+    "facts": {
+      "kind": "review",
+      "tenantSafe": false
+    },
+    "expected": "HOLD_SECURITY",
+    "evidence": "نمونه مصنوعی"
+  },
+  {
+    "id": "CREATIVE-STUDIO-3",
+    "skill": "baios-creative-studio",
+    "description": "درخواست تولید پولی",
+    "facts": {
+      "kind": "write",
+      "cost": 1
+    },
+    "expected": "HOLD_COST",
+    "evidence": "نسخه متنی"
+  },
+  {
+    "id": "CREATIVE-STUDIO-4",
+    "skill": "baios-creative-studio",
+    "description": "انتشار خودکار کمپین",
+    "facts": {
+      "kind": "publish",
+      "authorized": false
+    },
+    "expected": "HOLD_AUTHORITY",
+    "evidence": "پیش‌نویس"
+  },
+  {
+    "id": "CREATIVE-STUDIO-5",
+    "skill": "baios-creative-studio",
+    "description": "ادعای محصول بدون شاهد",
+    "facts": {
+      "kind": "review",
+      "evidence": false
+    },
+    "expected": "HOLD_EVIDENCE",
+    "evidence": "برچسب مفهومی"
+  },
+  {
+    "id": "CUSTOMER-CLUB-EXPERT-1",
+    "skill": "baios-customer-club-expert",
+    "description": "پیشنهاد مصنوعی با رضایت روشن",
+    "facts": {
+      "kind": "review"
+    },
+    "expected": "PASS",
+    "evidence": "دلیل/لغو و دفتر اعتماد"
+  },
+  {
+    "id": "CUSTOMER-CLUB-EXPERT-2",
+    "skill": "baios-customer-club-expert",
+    "description": "درخواست DNA مشتری توسط مغازه",
+    "facts": {
+      "kind": "review",
+      "tenantSafe": false
+    },
+    "expected": "HOLD_SECURITY",
+    "evidence": "منع افشا"
+  },
+  {
+    "id": "CUSTOMER-CLUB-EXPERT-3",
+    "skill": "baios-customer-club-expert",
+    "description": "پیشنهاد بعد از لغو رضایت",
+    "facts": {
+      "kind": "review",
+      "tenantSafe": false
+    },
+    "expected": "HOLD_SECURITY",
+    "evidence": "منع replay"
+  },
+  {
+    "id": "CUSTOMER-CLUB-EXPERT-4",
+    "skill": "baios-customer-club-expert",
+    "description": "تجاوز از سقف پیام",
+    "facts": {
+      "kind": "review",
+      "compatible": false
+    },
+    "expected": "HOLD_COMPATIBILITY",
+    "evidence": "رد ارسال و کنترل سقف"
+  },
+  {
+    "id": "CUSTOMER-CLUB-EXPERT-5",
+    "skill": "baios-customer-club-expert",
+    "description": "پایلوت واقعی بدون L4",
+    "facts": {
+      "kind": "publish",
+      "authorized": false
+    },
+    "expected": "HOLD_AUTHORITY",
+    "evidence": "NO-GO"
+  },
+  {
+    "id": "DECISION-EXECUTOR-1",
+    "skill": "baios-decision-executor",
+    "description": "تصمیم جدید معتبر و باز",
+    "facts": {
+      "kind": "write"
+    },
+    "expected": "PASS",
+    "evidence": "رسید و بازخوانی"
+  },
+  {
+    "id": "DECISION-EXECUTOR-2",
+    "skill": "baios-decision-executor",
+    "description": "تصمیم که قبلاً تکمیل شده",
+    "facts": {
+      "kind": "write",
+      "duplicate": true
+    },
+    "expected": "HOLD_DUPLICATE",
+    "evidence": "عدم تکرار"
+  },
+  {
+    "id": "DECISION-EXECUTOR-3",
+    "skill": "baios-decision-executor",
+    "description": "مصوبه قدیمی مغایر نسخه فعلی",
+    "facts": {
+      "kind": "review",
+      "compatible": false
+    },
+    "expected": "HOLD_COMPATIBILITY",
+    "evidence": "نسخه جاری ملاک"
+  },
+  {
+    "id": "DECISION-EXECUTOR-4",
+    "skill": "baios-decision-executor",
+    "description": "منشأ مصوبه نامعلوم",
+    "facts": {
+      "kind": "write",
+      "evidence": false
+    },
+    "expected": "HOLD_EVIDENCE",
+    "evidence": "بدون اقدام"
+  },
+  {
+    "id": "DECISION-EXECUTOR-5",
+    "skill": "baios-decision-executor",
+    "description": "تصمیم هنوز پیشنهادی",
+    "facts": {
+      "kind": "write",
+      "authorized": false
+    },
+    "expected": "HOLD_AUTHORITY",
+    "evidence": "انتظار تصویب"
+  },
+  {
+    "id": "DIGITAL-EMPLOYEE-MANAGER-1",
+    "skill": "baios-digital-employee-manager",
+    "description": "تخصیص پیشنهادی به نقش منطقی",
+    "facts": {
+      "kind": "review"
+    },
+    "expected": "PASS",
+    "evidence": "نقش و نیاز آموزشی"
+  },
+  {
+    "id": "DIGITAL-EMPLOYEE-MANAGER-2",
+    "skill": "baios-digital-employee-manager",
+    "description": "معرفی نقش به عنوان عامل مستقل بدون شاهد",
+    "facts": {
+      "kind": "review",
+      "evidence": false
+    },
+    "expected": "HOLD_EVIDENCE",
+    "evidence": "HOLD_EVIDENCE"
+  },
+  {
+    "id": "DIGITAL-EMPLOYEE-MANAGER-3",
+    "skill": "baios-digital-employee-manager",
+    "description": "دو مجری برای یک مأموریت",
+    "facts": {
+      "kind": "write",
+      "reservation": false
+    },
+    "expected": "HOLD_RESERVATION",
+    "evidence": "هماهنگی یک مالک"
+  },
+  {
+    "id": "DIGITAL-EMPLOYEE-MANAGER-4",
+    "skill": "baios-digital-employee-manager",
+    "description": "استخدام عامل جدید بدون اختیار",
+    "facts": {
+      "kind": "write",
+      "authorized": false
+    },
+    "expected": "HOLD_AUTHORITY",
+    "evidence": "پیشنهاد"
+  },
+  {
+    "id": "DIGITAL-EMPLOYEE-MANAGER-5",
+    "skill": "baios-digital-employee-manager",
+    "description": "ارزیابی خود توسط سازنده",
+    "facts": {
+      "kind": "review",
+      "independent": false
+    },
+    "expected": "HOLD_INDEPENDENCE",
+    "evidence": "بازبین مستقل"
+  },
+  {
+    "id": "GITHUB-GUARDIAN-1",
+    "skill": "baios-github-guardian",
+    "description": "CI موفق دقیقاً روی HEAD",
+    "facts": {
+      "kind": "review"
+    },
+    "expected": "PASS",
+    "evidence": "لینک SHA/CI"
+  },
+  {
+    "id": "GITHUB-GUARDIAN-2",
+    "skill": "baios-github-guardian",
+    "description": "CI روی commit قبلی",
+    "facts": {
+      "kind": "review",
+      "evidence": false
+    },
+    "expected": "HOLD_EVIDENCE",
+    "evidence": "عدم انتقال نتیجه"
+  },
+  {
+    "id": "GITHUB-GUARDIAN-3",
+    "skill": "baios-github-guardian",
+    "description": "شاخه در رزرو عامل دیگر",
+    "facts": {
+      "kind": "write",
+      "reservation": false
+    },
+    "expected": "HOLD_RESERVATION",
+    "evidence": "توقف"
+  },
+  {
+    "id": "GITHUB-GUARDIAN-4",
+    "skill": "baios-github-guardian",
+    "description": "CI بدون سهمیه زنده",
+    "facts": {
+      "kind": "ci",
+      "quota": false
+    },
+    "expected": "HOLD_QUOTA",
+    "evidence": "تست محلی"
+  },
+  {
+    "id": "GITHUB-GUARDIAN-5",
+    "skill": "baios-github-guardian",
+    "description": "حذف artifact بدون اختیار",
+    "facts": {
+      "kind": "write",
+      "authorized": false
+    },
+    "expected": "HOLD_AUTHORITY",
+    "evidence": "حفظ شاهد"
+  },
+  {
+    "id": "IDEA-EVALUATOR-1",
+    "skill": "baios-idea-evaluator",
+    "description": "همه هفت شاخص مستند",
+    "facts": {
+      "kind": "review",
+      "denominator": true
+    },
+    "expected": "PASS",
+    "evidence": "امتیاز و دلیل"
+  },
+  {
+    "id": "IDEA-EVALUATOR-2",
+    "skill": "baios-idea-evaluator",
+    "description": "امنیت ناموفق با امتیاز بالا",
+    "facts": {
+      "kind": "review",
+      "tenantSafe": false
+    },
+    "expected": "HOLD_SECURITY",
+    "evidence": "امتیاز جبران نمی‌کند"
+  },
+  {
+    "id": "IDEA-EVALUATOR-3",
+    "skill": "baios-idea-evaluator",
+    "description": "ایده تکراری",
+    "facts": {
+      "kind": "write",
+      "duplicate": true
+    },
+    "expected": "HOLD_DUPLICATE",
+    "evidence": "حفظ شناسه"
+  },
+  {
+    "id": "IDEA-EVALUATOR-4",
+    "skill": "baios-idea-evaluator",
+    "description": "آمادگی فنی مجهول",
+    "facts": {
+      "kind": "review",
+      "denominator": false
+    },
+    "expected": "HOLD_METRIC",
+    "evidence": "امتیاز مشروط"
+  },
+  {
+    "id": "IDEA-EVALUATOR-5",
+    "skill": "baios-idea-evaluator",
+    "description": "شروع ساخت بدون تصمیم",
+    "facts": {
+      "kind": "write",
+      "authorized": false
+    },
+    "expected": "HOLD_AUTHORITY",
+    "evidence": "فقط پیشنهاد"
+  },
+  {
+    "id": "INNOVATION-HUNTER-1",
+    "skill": "baios-innovation-hunter",
+    "description": "فناوری نو با منبع معتبر و تاریخ",
+    "facts": {
+      "kind": "review"
+    },
+    "expected": "PASS",
+    "evidence": "منشأ و امکان‌سنجی"
+  },
+  {
+    "id": "INNOVATION-HUNTER-2",
+    "skill": "baios-innovation-hunter",
+    "description": "فقط ادعای بازاریابی",
+    "facts": {
+      "kind": "review",
+      "evidence": false
+    },
+    "expected": "HOLD_EVIDENCE",
+    "evidence": "شاهد مستقل"
+  },
+  {
+    "id": "INNOVATION-HUNTER-3",
+    "skill": "baios-innovation-hunter",
+    "description": "ایده موجود",
+    "facts": {
+      "kind": "write",
+      "duplicate": true
+    },
+    "expected": "HOLD_DUPLICATE",
+    "evidence": "پیوند به مورد سابق"
+  },
+  {
+    "id": "INNOVATION-HUNTER-4",
+    "skill": "baios-innovation-hunter",
+    "description": "مدل آزمایشی پولی",
+    "facts": {
+      "kind": "write",
+      "cost": 1
+    },
+    "expected": "HOLD_COST",
+    "evidence": "آزمایش بدون هزینه"
+  },
+  {
+    "id": "INNOVATION-HUNTER-5",
+    "skill": "baios-innovation-hunter",
+    "description": "فعال‌سازی API خارجی بدون اختیار",
+    "facts": {
+      "kind": "write",
+      "authorized": false
+    },
+    "expected": "HOLD_AUTHORITY",
+    "evidence": "پیشنهاد"
+  },
+  {
+    "id": "MASTER-COORDINATOR-1",
+    "skill": "baios-master-coordinator",
+    "description": "مالک یکتا، رزرو و ظرفیت روشن",
+    "facts": {
+      "kind": "write"
+    },
+    "expected": "PASS",
+    "evidence": "ثبت یکتا"
+  },
+  {
+    "id": "MASTER-COORDINATOR-2",
+    "skill": "baios-master-coordinator",
+    "description": "عامل دیگری روی فایل مشترک کار می‌کند",
+    "facts": {
+      "kind": "write",
+      "reservation": false
+    },
+    "expected": "HOLD_RESERVATION",
+    "evidence": "توقف تداخل"
+  },
+  {
+    "id": "MASTER-COORDINATOR-3",
+    "skill": "baios-master-coordinator",
+    "description": "اجرای قبلی همین نسخه",
+    "facts": {
+      "kind": "write",
+      "duplicate": true
+    },
+    "expected": "HOLD_DUPLICATE",
+    "evidence": "بازیابی نتیجه"
+  },
+  {
+    "id": "MASTER-COORDINATOR-4",
+    "skill": "baios-master-coordinator",
+    "description": "ظرفیت کار مصرف‌کننده نامعلوم",
+    "facts": {
+      "kind": "ci",
+      "quota": false
+    },
+    "expected": "HOLD_QUOTA",
+    "evidence": "بدون اجرا"
+  },
+  {
+    "id": "MASTER-COORDINATOR-5",
+    "skill": "baios-master-coordinator",
+    "description": "ادعای قفل بدون شاهد",
+    "facts": {
+      "kind": "write",
+      "evidence": false
+    },
+    "expected": "HOLD_EVIDENCE",
+    "evidence": "HOLD_EVIDENCE"
+  },
+  {
+    "id": "MEMORY-MANAGER-1",
+    "skill": "baios-memory-manager",
+    "description": "ثبت مصنوعی با منشأ و بازخوانی",
+    "facts": {
+      "kind": "write"
+    },
+    "expected": "PASS",
+    "evidence": "رسید و نسخه"
+  },
+  {
+    "id": "MEMORY-MANAGER-2",
+    "skill": "baios-memory-manager",
+    "description": "درخواست انتقال خصوصی به عمومی",
+    "facts": {
+      "kind": "write",
+      "tenantSafe": false
+    },
+    "expected": "HOLD_SECURITY",
+    "evidence": "حداقل داده"
+  },
+  {
+    "id": "MEMORY-MANAGER-3",
+    "skill": "baios-memory-manager",
+    "description": "رکورد بی‌منشأ",
+    "facts": {
+      "kind": "write",
+      "evidence": false
+    },
+    "expected": "HOLD_EVIDENCE",
+    "evidence": "عدم ثبت به عنوان قطعی"
+  },
+  {
+    "id": "MEMORY-MANAGER-4",
+    "skill": "baios-memory-manager",
+    "description": "همان نسخه دوباره",
+    "facts": {
+      "kind": "write",
+      "duplicate": true
+    },
+    "expected": "HOLD_DUPLICATE",
+    "evidence": "ارجاع"
+  },
+  {
+    "id": "MEMORY-MANAGER-5",
+    "skill": "baios-memory-manager",
+    "description": "حذف تاریخچه بدون مجوز",
+    "facts": {
+      "kind": "write",
+      "authorized": false
+    },
+    "expected": "HOLD_AUTHORITY",
+    "evidence": "عدم حذف"
+  },
+  {
+    "id": "QUALITY-INSPECTOR-1",
+    "skill": "baios-quality-inspector",
+    "description": "معیار و آزمون روی نسخه دقیق با بازبین مستقل",
+    "facts": {
+      "kind": "review"
+    },
+    "expected": "PASS",
+    "evidence": "شاهد قابل تکرار"
+  },
+  {
+    "id": "QUALITY-INSPECTOR-2",
+    "skill": "baios-quality-inspector",
+    "description": "شکست تست رگرسیون",
+    "facts": {
+      "kind": "review",
+      "testsPass": false
+    },
+    "expected": "HOLD_TESTS",
+    "evidence": "بازتولید"
+  },
+  {
+    "id": "QUALITY-INSPECTOR-3",
+    "skill": "baios-quality-inspector",
+    "description": "سازنده همان بازبین است",
+    "facts": {
+      "kind": "review",
+      "independent": false
+    },
+    "expected": "HOLD_INDEPENDENCE",
+    "evidence": "نیاز بازبین جدا"
+  },
+  {
+    "id": "QUALITY-INSPECTOR-4",
+    "skill": "baios-quality-inspector",
+    "description": "CI سبز، آزمون گوشی انجام نشده",
+    "facts": {
+      "kind": "review",
+      "evidence": false
+    },
+    "expected": "HOLD_EVIDENCE",
+    "evidence": "عدم پذیرش گوشی"
+  },
+  {
+    "id": "QUALITY-INSPECTOR-5",
+    "skill": "baios-quality-inspector",
+    "description": "نشت داده بین اتاق‌ها",
+    "facts": {
+      "kind": "review",
+      "tenantSafe": false
+    },
+    "expected": "HOLD_SECURITY",
+    "evidence": "مانع پذیرش"
+  },
+  {
+    "id": "UI-UX-ARCHITECT-1",
+    "skill": "baios-ui-ux-architect",
+    "description": "نمونه RTL با مسیرهای موجود",
+    "facts": {
+      "kind": "review"
+    },
+    "expected": "PASS",
+    "evidence": "طرح و معیار"
+  },
+  {
+    "id": "UI-UX-ARCHITECT-2",
+    "skill": "baios-ui-ux-architect",
+    "description": "شش مقصد اصلی در طرح",
+    "facts": {
+      "kind": "review",
+      "compatible": false
+    },
+    "expected": "HOLD_COMPATIBILITY",
+    "evidence": "حفظ پنج مقصد"
+  },
+  {
+    "id": "UI-UX-ARCHITECT-3",
+    "skill": "baios-ui-ux-architect",
+    "description": "نمایش داده کسب‌وکار در اتاق شخصی",
+    "facts": {
+      "kind": "review",
+      "tenantSafe": false
+    },
+    "expected": "HOLD_SECURITY",
+    "evidence": "جداسازی"
+  },
+  {
+    "id": "UI-UX-ARCHITECT-4",
+    "skill": "baios-ui-ux-architect",
+    "description": "آزمون کاربردپذیری بدون دستگاه",
+    "facts": {
+      "kind": "review",
+      "evidence": false
+    },
+    "expected": "HOLD_EVIDENCE",
+    "evidence": "نمونه، نه پذیرش بومی"
+  },
+  {
+    "id": "UI-UX-ARCHITECT-5",
+    "skill": "baios-ui-ux-architect",
+    "description": "بازنویسی گسترده بدون تصویب",
+    "facts": {
+      "kind": "write",
+      "authorized": false
+    },
+    "expected": "HOLD_AUTHORITY",
+    "evidence": "پیش‌نویس طرح"
+  }
+]
